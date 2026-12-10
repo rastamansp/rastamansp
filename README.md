@@ -120,8 +120,12 @@ Ferramentas internas que os outros apps consomem. Nenhum dado sai da infraestrut
 
 ## 📊 GitHub
 
-![Top linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=rastamansp&layout=compact&langs_count=6&theme=tokyonight&cache_seconds=1800)
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=rastamansp&show_icons=true&count_private=true&theme=tokyonight&cache_seconds=1800)
+![Perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rastamansp&theme=tokyonight)
+
+![Linguagens](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rastamansp&theme=tokyonight)
+![Estatísticas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rastamansp&theme=tokyonight)
+
+![Sequência](https://streak-stats.demolab.com?user=rastamansp&theme=tokyonight&locale=pt_BR)
 
 ---
 
